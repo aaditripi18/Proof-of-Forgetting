@@ -4,4 +4,4 @@ Pure-numpy modules (data.partition, verify.loss_mia, stats, ledger, config) impo
 without torch so their tests run anywhere; torch is imported only where training
 or inference happens.
 """
-__version__ = "0.1.0"
+__version__ = "1.0.0"

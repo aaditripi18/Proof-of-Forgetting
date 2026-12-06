@@ -1,6 +1,6 @@
 [project]
 name = "proof-of-forgetting"
-version = "0.1.0"
+version = "1.0.0"
 description = "Can a federated client prove it was forgotten? Auditing the verification of federated unlearning."
 requires-python = ">=3.10"
 dependencies = [
